@@ -1,0 +1,23 @@
+{
+  "name": "taskflow-app",
+  "version": "1.0.0",
+  "description": "Aplicación de gestor de tareas interactiva",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "todo",
+    "tasks",
+    "app"
+  ],
+  "author": "Robert J. Rodriguez Batista",
+  "license": "MIT",
+  "engines": {
+    "node": "18.x"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

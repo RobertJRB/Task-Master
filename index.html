@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aplicación de tareas interactiva">
+    <title>Task-Master - Gestor de Tareas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="header-content">
+                <h1>📋 Task-Master</h1>
+                <p class="subtitle">Tu gestor de tareas personal</p>
+            </div>
+        </header>
+
+        <main class="main">
+            <section class="input-section">
+                <div class="input-group">
+                    <input 
+                        type="text" 
+                        id="taskInput" 
+                        class="task-input" 
+                        placeholder="Agregar una nueva tarea..."
+                        autocomplete="off"
+                    >
+                    <button id="addBtn" class="btn btn-add">Agregar</button>
+                </div>
+            </section>
+
+            <section class="filters">
+                <button class="filter-btn active" data-filter="all">Todas</button>
+                <button class="filter-btn" data-filter="active">Activas</button>
+                <button class="filter-btn" data-filter="completed">Completadas</button>
+            </section>
+
+            <section class="tasks-section">
+                <ul id="taskList" class="task-list"></ul>
+                <div id="emptyState" class="empty-state">
+                    <p>📝 No hay tareas. ¡Crea una para comenzar!</p>
+                </div>
+            </section>
+
+            <section class="stats">
+                <div class="stat-item">
+                    <span class="stat-label">Total:</span>
+                    <span id="totalCount" class="stat-value">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Completadas:</span>
+                    <span id="completedCount" class="stat-value">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Pendientes:</span>
+                    <span id="pendingCount" class="stat-value">0</span>
+                </div>
+            </section>
+
+            <section class="actions">
+                <button id="clearBtn" class="btn btn-secondary">Limpiar Completadas</button>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; Aplicación de Tareas</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
